@@ -10,9 +10,9 @@ Notes and lesson code from the deeplearning.ai MCP course (taught by Anthropic).
 
 | Lesson | Topic | Status |
 |---|---|---|
-| L1 | 入门概念 | Done |
-| L2 | 入门概念 | Done |
-| L3 | - | Not started |
+| L1 | Intro-Why MCP | Done |
+| L2 | MCP Architecture | Done |
+| L3 | - | Chatbot Example | Done |
 | L4 | - | Not started |
 | L5 | - | Not started |
 | L6 | - | Not started |
